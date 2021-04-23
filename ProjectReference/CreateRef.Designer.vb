@@ -408,6 +408,7 @@ Partial Class CreateRef
         Me.btnCreate.BackColor = System.Drawing.Color.Transparent
         Me.btnCreate.BaseColor = System.Drawing.Color.FromArgb(CType(CType(35, Byte), Integer), CType(CType(168, Byte), Integer), CType(CType(109, Byte), Integer))
         Me.btnCreate.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnCreate.Enabled = False
         Me.btnCreate.Font = New System.Drawing.Font("Segoe UI", 10.0!)
         Me.btnCreate.Location = New System.Drawing.Point(598, 141)
         Me.btnCreate.Name = "btnCreate"

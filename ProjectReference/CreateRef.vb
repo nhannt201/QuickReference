@@ -18,18 +18,6 @@ Public Class CreateRef
             If My.Computer.Network.IsAvailable Then
                 Dim address As Uri = New Uri(path)
                 domain = address.Host
-                'Using client As New WebClient
-                '    ' Set one of the headers.
-                '    client.Headers("User-Agent") = "Googlebot/2.1"
-                '    client.Headers("Accept-Encoding") = "gzip"
-
-                '    ' Download data.
-                '    Dim arr() As Byte = client.DownloadData("https://trungnhan.name.vn/tai-sao-moi-nguoi-deu-u-me-pi-network/")
-
-                '    ' Display result.
-                '    Console.WriteLine(arr.Length)
-                '    Console.WriteLine(client.ResponseHeaders("Content-Encoding"))
-                'End Using
 
                 Dim request As HttpWebRequest
                 Dim response As HttpWebResponse = Nothing
@@ -94,11 +82,11 @@ Public Class CreateRef
                 CreateReference()
                 'CreateReference()
             Else
-                MsgBox("You DON'T HAVE internet connection...")
+                txtStatus.Text = ("Status: You DON'T HAVE internet connection...")
                 Me.Close()
             End If
         Catch
-            MsgBox("An error occurred, it seems that the URL you entered is not valid!")
+            txtStatus.Text = ("Status: An error occurred, it seems that the URL you entered is not valid!")
         End Try
     End Sub
 
@@ -178,26 +166,17 @@ Public Class CreateRef
     Sub saveRecent(ref As String)
 
         If System.IO.File.Exists(Path) Then
-            Dim line As String
-            Using reader As New StreamReader(Path)
-                line = reader.ReadLine()
+            Using writer As New StreamWriter(Path, True)
+                writer.WriteLine(vbNewLine + "--------------" + vbNewLine + ref)
             End Using
-
-            If line.Length > 0 Then
-                Using writer As New StreamWriter(Path, True)
-                    writer.WriteLine(ref + vbNewLine + line)
-                End Using
-            Else
-                Using writer As New StreamWriter(Path, True)
-                    writer.WriteLine(ref)
-                End Using
-            End If
         Else
             Dim fs As FileStream = File.Create(Path)
-            Dim info As Byte() = New UTF8Encoding(True).GetBytes(ref)
-            fs.Write(info, 0, info.Length)
             fs.Close()
+            Using writer As New StreamWriter(Path, True)
+                writer.WriteLine(ref)
+            End Using
         End If
+
     End Sub
 
     Private Sub Reference_Load(sender As Object, e As EventArgs) Handles MyBase.Load
@@ -217,6 +196,7 @@ Public Class CreateRef
         getContent(txtUrlInput.Text)
         Me.Height = 356
         Me.CenterToScreen()
+        btnCreate.Enabled = True
         tmW.Stop()
     End Sub
 

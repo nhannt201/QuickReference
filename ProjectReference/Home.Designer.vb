@@ -33,10 +33,6 @@ Partial Class Home
         Me.tab2 = New System.Windows.Forms.TabPage()
         Me.txtInput2 = New System.Windows.Forms.TextBox()
         Me.btnCreate = New QuickReference.FlatButton()
-        Me.tab3 = New System.Windows.Forms.TabPage()
-        Me.btnReload = New QuickReference.FlatButton()
-        Me.btnDelete = New QuickReference.FlatButton()
-        Me.txtHistory = New System.Windows.Forms.TextBox()
         Me.tab4 = New System.Windows.Forms.TabPage()
         Me.txtIntro = New System.Windows.Forms.TextBox()
         Me.lbNameVer = New System.Windows.Forms.Label()
@@ -47,7 +43,6 @@ Partial Class Home
         Me.FlatTabControl1.SuspendLayout()
         Me.tab1.SuspendLayout()
         Me.tab2.SuspendLayout()
-        Me.tab3.SuspendLayout()
         Me.tab4.SuspendLayout()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
@@ -94,7 +89,6 @@ Partial Class Home
         Me.FlatTabControl1.BaseColor = System.Drawing.Color.FromArgb(CType(CType(45, Byte), Integer), CType(CType(47, Byte), Integer), CType(CType(49, Byte), Integer))
         Me.FlatTabControl1.Controls.Add(Me.tab1)
         Me.FlatTabControl1.Controls.Add(Me.tab2)
-        Me.FlatTabControl1.Controls.Add(Me.tab3)
         Me.FlatTabControl1.Controls.Add(Me.tab4)
         Me.FlatTabControl1.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.FlatTabControl1.ItemSize = New System.Drawing.Size(160, 40)
@@ -201,61 +195,6 @@ Partial Class Home
         Me.btnCreate.Text = "Create"
         Me.btnCreate.TextColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(243, Byte), Integer))
         '
-        'tab3
-        '
-        Me.tab3.BackColor = System.Drawing.Color.FromArgb(CType(CType(60, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(73, Byte), Integer))
-        Me.tab3.Controls.Add(Me.btnReload)
-        Me.tab3.Controls.Add(Me.btnDelete)
-        Me.tab3.Controls.Add(Me.txtHistory)
-        Me.tab3.Location = New System.Drawing.Point(4, 44)
-        Me.tab3.Name = "tab3"
-        Me.tab3.Size = New System.Drawing.Size(767, 222)
-        Me.tab3.TabIndex = 2
-        Me.tab3.Text = "Reference History"
-        '
-        'btnReload
-        '
-        Me.btnReload.BackColor = System.Drawing.Color.Transparent
-        Me.btnReload.BaseColor = System.Drawing.Color.FromArgb(CType(CType(35, Byte), Integer), CType(CType(168, Byte), Integer), CType(CType(109, Byte), Integer))
-        Me.btnReload.Cursor = System.Windows.Forms.Cursors.Hand
-        Me.btnReload.Font = New System.Drawing.Font("Segoe UI", 12.0!)
-        Me.btnReload.Location = New System.Drawing.Point(539, 181)
-        Me.btnReload.Name = "btnReload"
-        Me.btnReload.Rounded = False
-        Me.btnReload.Size = New System.Drawing.Size(107, 35)
-        Me.btnReload.TabIndex = 9
-        Me.btnReload.Text = "Refresh"
-        Me.btnReload.TextColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(243, Byte), Integer))
-        '
-        'btnDelete
-        '
-        Me.btnDelete.BackColor = System.Drawing.Color.Transparent
-        Me.btnDelete.BaseColor = System.Drawing.Color.FromArgb(CType(CType(35, Byte), Integer), CType(CType(168, Byte), Integer), CType(CType(109, Byte), Integer))
-        Me.btnDelete.Cursor = System.Windows.Forms.Cursors.Hand
-        Me.btnDelete.Font = New System.Drawing.Font("Segoe UI", 12.0!)
-        Me.btnDelete.Location = New System.Drawing.Point(652, 181)
-        Me.btnDelete.Name = "btnDelete"
-        Me.btnDelete.Rounded = False
-        Me.btnDelete.Size = New System.Drawing.Size(107, 35)
-        Me.btnDelete.TabIndex = 8
-        Me.btnDelete.Text = "Clear History"
-        Me.btnDelete.TextColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(243, Byte), Integer))
-        '
-        'txtHistory
-        '
-        Me.txtHistory.BackColor = System.Drawing.Color.FromArgb(CType(CType(45, Byte), Integer), CType(CType(47, Byte), Integer), CType(CType(49, Byte), Integer))
-        Me.txtHistory.BorderStyle = System.Windows.Forms.BorderStyle.None
-        Me.txtHistory.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtHistory.ForeColor = System.Drawing.Color.Silver
-        Me.txtHistory.Location = New System.Drawing.Point(6, 6)
-        Me.txtHistory.MaxLength = 30000
-        Me.txtHistory.Multiline = True
-        Me.txtHistory.Name = "txtHistory"
-        Me.txtHistory.ReadOnly = True
-        Me.txtHistory.ScrollBars = System.Windows.Forms.ScrollBars.Vertical
-        Me.txtHistory.Size = New System.Drawing.Size(753, 169)
-        Me.txtHistory.TabIndex = 7
-        '
         'tab4
         '
         Me.tab4.BackColor = System.Drawing.Color.FromArgb(CType(CType(60, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(73, Byte), Integer))
@@ -349,8 +288,6 @@ Partial Class Home
         Me.tab1.PerformLayout()
         Me.tab2.ResumeLayout(False)
         Me.tab2.PerformLayout()
-        Me.tab3.ResumeLayout(False)
-        Me.tab3.PerformLayout()
         Me.tab4.ResumeLayout(False)
         Me.tab4.PerformLayout()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).EndInit()
@@ -364,7 +301,6 @@ Partial Class Home
     Friend WithEvents FlatTabControl1 As FlatTabControl
     Friend WithEvents tab1 As TabPage
     Friend WithEvents tab2 As TabPage
-    Friend WithEvents tab3 As TabPage
     Friend WithEvents tab4 As TabPage
     Friend WithEvents txtStatus As FlatStatusBar
     Friend WithEvents btnResult As FlatButton
@@ -375,7 +311,4 @@ Partial Class Home
     Friend WithEvents txtIntro As TextBox
     Friend WithEvents lbNameVer As Label
     Friend WithEvents PictureBox1 As PictureBox
-    Friend WithEvents txtHistory As TextBox
-    Friend WithEvents btnDelete As FlatButton
-    Friend WithEvents btnReload As FlatButton
 End Class

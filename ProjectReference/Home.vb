@@ -195,13 +195,12 @@ Public Class Home
         txtHistory.Clear()
         If System.IO.File.Exists(path) Then
             Dim lines() As String = System.IO.File.ReadAllLines(path)
-
+            'For i = 0 To lines.Length - 1
             For Each line As String In lines
-                txtHistory.Text += line + vbNewLine
+                txtHistory.Text += line
             Next
-
         Else
-            txtHistory.Text = "Empty history!"
+            ' txtHistory.Text = "Empty history!"
         End If
     End Sub
     Private Sub txtInput_MouseClick(sender As Object, e As MouseEventArgs)
@@ -242,7 +241,7 @@ Public Class Home
         txtInput2.Clear()
     End Sub
 
-    Private Sub btnDelete_Click(sender As Object, e As EventArgs) Handles btnDelete.Click
+    Private Sub btnDelete_Click(sender As Object, e As EventArgs)
         If System.IO.File.Exists(Application.StartupPath & "\log.ref") Then
             Try
                 Kill(Application.StartupPath & "\log.ref")
@@ -253,7 +252,7 @@ Public Class Home
         End If
     End Sub
 
-    Private Sub btnReload_Click(sender As Object, e As EventArgs) Handles btnReload.Click
+    Private Sub btnReload_Click(sender As Object, e As EventArgs)
         btnReload.Enabled = False
         txtStatus.Text = "Status: Reloading..."
         loadHistory()
