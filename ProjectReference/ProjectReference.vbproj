@@ -100,6 +100,12 @@
     <Compile Include="AboutBox.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="CheckUpdate.Designer.vb">
+      <DependentUpon>CheckUpdate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CheckUpdate.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="CreateRef.Designer.vb">
       <DependentUpon>CreateRef.vb</DependentUpon>
     </Compile>
@@ -178,6 +184,9 @@
   <ItemGroup>
     <EmbeddedResource Include="AboutBox.resx">
       <DependentUpon>AboutBox.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CheckUpdate.resx">
+      <DependentUpon>CheckUpdate.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="CreateRef.resx">
       <DependentUpon>CreateRef.vb</DependentUpon>

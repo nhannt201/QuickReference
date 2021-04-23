@@ -161,23 +161,23 @@ Public Class CreateRef
             'txtInText.Text += siteName.Replace(". ", ", ") + txtYearPublic.Text
         End If
         'save history
-        saveRecent(txtResult.Text)
+        ' saveRecent(txtResult.Text)
     End Sub
-    Sub saveRecent(ref As String)
+    'Sub saveRecent(ref As String)
 
-        If System.IO.File.Exists(Path) Then
-            Using writer As New StreamWriter(Path, True)
-                writer.WriteLine(vbNewLine + "--------------" + vbNewLine + ref)
-            End Using
-        Else
-            Dim fs As FileStream = File.Create(Path)
-            fs.Close()
-            Using writer As New StreamWriter(Path, True)
-                writer.WriteLine(ref)
-            End Using
-        End If
+    '    If System.IO.File.Exists(Path) Then
+    '        Using writer As New StreamWriter(Path, True)
+    '            writer.WriteLine(vbNewLine + "--------------" + vbNewLine + ref)
+    '        End Using
+    '    Else
+    '        Dim fs As FileStream = File.Create(Path)
+    '        fs.Close()
+    '        Using writer As New StreamWriter(Path, True)
+    '            writer.WriteLine(ref)
+    '        End Using
+    '    End If
 
-    End Sub
+    'End Sub
 
     Private Sub Reference_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         'p2.Visible = False

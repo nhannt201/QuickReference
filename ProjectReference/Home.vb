@@ -187,22 +187,24 @@ Public Class Home
         txtIntro.Text = My.Application.Info.Description + vbNewLine + "---------------" + vbNewLine + "Quick Reference" + vbNewLine + "Version: " + My.Application.Info.Version.ToString + vbNewLine + "Developed by SUN Studio" + vbNewLine + "Author & Programmer: Nguyễn Trung Nhẫn" + vbNewLine + "Tester: Phạm Thành Hây" + vbNewLine + "Email contact: sunstudio.dev@gmail.com"
         txtIntro.Text += vbNewLine + "---------------" + vbNewLine + "Flat UI Theme" + vbNewLine + "Creator: iSynthesis (HF)" + vbNewLine + "Version: 1.0.4"
         'read file recent
-        loadHistory()
+        '    loadHistory()
+        'kiem tra cap nhat
+
     End Sub
 
-    Sub loadHistory()
-        Dim path = Application.StartupPath & "\log.ref"
-        txtHistory.Clear()
-        If System.IO.File.Exists(path) Then
-            Dim lines() As String = System.IO.File.ReadAllLines(path)
-            'For i = 0 To lines.Length - 1
-            For Each line As String In lines
-                txtHistory.Text += line
-            Next
-        Else
-            ' txtHistory.Text = "Empty history!"
-        End If
-    End Sub
+    'Sub loadHistory()
+    '    Dim path = Application.StartupPath & "\log.ref"
+    '    txtHistory.Clear()
+    '    If System.IO.File.Exists(path) Then
+    '        Dim lines() As String = System.IO.File.ReadAllLines(path)
+    '        'For i = 0 To lines.Length - 1
+    '        For Each line As String In lines
+    '            txtHistory.Text += line
+    '        Next
+    '    Else
+    '        ' txtHistory.Text = "Empty history!"
+    '    End If
+    'End Sub
     Private Sub txtInput_MouseClick(sender As Object, e As MouseEventArgs)
         txtInput.Text = ""
     End Sub
@@ -241,24 +243,24 @@ Public Class Home
         txtInput2.Clear()
     End Sub
 
-    Private Sub btnDelete_Click(sender As Object, e As EventArgs)
-        If System.IO.File.Exists(Application.StartupPath & "\log.ref") Then
-            Try
-                Kill(Application.StartupPath & "\log.ref")
-                txtHistory.Text = "Empty history!"
-            Catch
+    'Private Sub btnDelete_Click(sender As Object, e As EventArgs)
+    '    If System.IO.File.Exists(Application.StartupPath & "\log.ref") Then
+    '        Try
+    '            Kill(Application.StartupPath & "\log.ref")
+    '            txtHistory.Text = "Empty history!"
+    '        Catch
 
-            End Try
-        End If
-    End Sub
+    '        End Try
+    '    End If
+    'End Sub
 
-    Private Sub btnReload_Click(sender As Object, e As EventArgs)
-        btnReload.Enabled = False
-        txtStatus.Text = "Status: Reloading..."
-        loadHistory()
-        txtStatus.Text = "Status: Reloaded!"
-        btnReload.Enabled = True
-    End Sub
+    'Private Sub btnReload_Click(sender As Object, e As EventArgs)
+    '    btnReload.Enabled = False
+    '    txtStatus.Text = "Status: Reloading..."
+    '    loadHistory()
+    '    txtStatus.Text = "Status: Reloaded!"
+    '    btnReload.Enabled = True
+    'End Sub
 
 
 End Class

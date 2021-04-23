@@ -213,12 +213,12 @@ Partial Class Home
         Me.txtIntro.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.txtIntro.Font = New System.Drawing.Font("Segoe UI", 15.75!)
         Me.txtIntro.ForeColor = System.Drawing.Color.Silver
-        Me.txtIntro.Location = New System.Drawing.Point(223, 70)
+        Me.txtIntro.Location = New System.Drawing.Point(172, 70)
         Me.txtIntro.Multiline = True
         Me.txtIntro.Name = "txtIntro"
         Me.txtIntro.ReadOnly = True
         Me.txtIntro.ScrollBars = System.Windows.Forms.ScrollBars.Vertical
-        Me.txtIntro.Size = New System.Drawing.Size(524, 130)
+        Me.txtIntro.Size = New System.Drawing.Size(574, 130)
         Me.txtIntro.TabIndex = 7
         Me.txtIntro.Text = "The tool was built to help students easily References websites."
         '
@@ -227,7 +227,7 @@ Partial Class Home
         Me.lbNameVer.AutoSize = True
         Me.lbNameVer.Font = New System.Drawing.Font("Segoe UI", 24.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lbNameVer.ForeColor = System.Drawing.Color.Silver
-        Me.lbNameVer.Location = New System.Drawing.Point(215, 22)
+        Me.lbNameVer.Location = New System.Drawing.Point(169, 22)
         Me.lbNameVer.Name = "lbNameVer"
         Me.lbNameVer.Size = New System.Drawing.Size(261, 45)
         Me.lbNameVer.TabIndex = 6
@@ -236,9 +236,9 @@ Partial Class Home
         'PictureBox1
         '
         Me.PictureBox1.Image = CType(resources.GetObject("PictureBox1.Image"), System.Drawing.Image)
-        Me.PictureBox1.Location = New System.Drawing.Point(37, 22)
+        Me.PictureBox1.Location = New System.Drawing.Point(41, 46)
         Me.PictureBox1.Name = "PictureBox1"
-        Me.PictureBox1.Size = New System.Drawing.Size(163, 178)
+        Me.PictureBox1.Size = New System.Drawing.Size(106, 105)
         Me.PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom
         Me.PictureBox1.TabIndex = 5
         Me.PictureBox1.TabStop = False
