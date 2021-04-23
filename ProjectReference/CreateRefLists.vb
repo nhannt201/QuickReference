@@ -47,7 +47,7 @@ Public Class CreateRefLists
         Else
             getContent(lstURL.Lines(num_now).Trim)
             txtStatus.Text = "Referencing URL: " + lstURL.Lines(num_now).Trim
-            txtInfo.Text = "Information: " + numline + " URL need references. Completed " + count_cl.ToString + "/" + numline.ToString + " URLs."
+            txtInfo.Text = "Information: " + numline.ToString + " URL need references. Completed " + count_cl.ToString + "/" + numline.ToString + " URLs."
             Me.Text = "Create Reference Lists: " + count_cl.ToString + "/" + numline.ToString
             'frmSkin.Text = Me.Text
             num_now += 1
