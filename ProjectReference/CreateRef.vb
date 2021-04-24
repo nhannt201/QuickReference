@@ -202,10 +202,17 @@ Public Class CreateRef
 
     End Sub
 
-    ' Three things to note about writing an Async Function:
-    '  - The function has an Async modifier.
-    '  - Its return type is Task or Task(Of T). (See "Return Types" section.)
-    '  - As a matter of convention, its name ends in "Async".
+    Public Shared Function encode(ByVal str As String) As String
+        'supply True as the construction parameter to indicate
+        'that you wanted the class to emit BOM (Byte Order Mark)
+        'NOTE: this BOM value is the indicator of a UTF-8 string
+        Dim utf8Encoding As New System.Text.UTF8Encoding(True)
+        Dim encodedString() As Byte
+
+        encodedString = utf8Encoding.GetBytes(str)
+
+        Return utf8Encoding.GetString(encodedString)
+    End Function
     Async Function getContentAsync(pathurl As String) As Task
         Using client As New HttpClient()
             Dim address As Uri = New Uri(pathurl)
@@ -268,7 +275,8 @@ Public Class CreateRef
             Me.CenterToScreen()
             btnCreate.Enabled = True
             'CreateReference()
-
+            ' txtPageName.Text = encode(txtPageName.Text)
+            ' txtSiteName.Text = encode(txtSiteName.Text)
         End Using
 
     End Function

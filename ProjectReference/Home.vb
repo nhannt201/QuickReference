@@ -196,7 +196,7 @@ Public Class Home
         lbNameVer.Text = My.Application.Info.ProductName + " " + My.Application.Info.Version.ToString
         txtIntro.Text = My.Application.Info.Description + vbNewLine + "---------------" + vbNewLine + "Quick Reference" + vbNewLine + "Version: " + My.Application.Info.Version.ToString + vbNewLine + "Developed by SUN Studio" + vbNewLine + "Author & Programmer: Nguyễn Trung Nhẫn" + vbNewLine + "Tester: Phạm Thành Hây" + vbNewLine + "Email contact: sunstudio.dev@gmail.com"
         txtIntro.Text += vbNewLine + "---------------" + vbNewLine + "Flat UI Theme" + vbNewLine + "Creator: iSynthesis (HF)" + vbNewLine + "Version: 1.0.4"
-        CheckUpdateAsync()
+
 
     End Sub
 
@@ -275,6 +275,7 @@ Public Class Home
     '  - Its return type is Task or Task(Of T). (See "Return Types" section.)
     '  - As a matter of convention, its name ends in "Async".
     Async Function CheckUpdateAsync() As Task
+        tmCK.Stop()
         If My.Computer.Network.IsAvailable Then
 
             Using client As New HttpClient()
@@ -299,4 +300,8 @@ Public Class Home
             End Using
         End If
     End Function
+
+    Private Sub tmCK_Tick(sender As Object, e As EventArgs) Handles tmCK.Tick
+        CheckUpdateAsync()
+    End Sub
 End Class

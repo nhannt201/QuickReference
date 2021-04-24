@@ -57,7 +57,17 @@ Public Class CreateRefLists
 
 
     End Sub
+    Public Shared Function encode(ByVal str As String) As String
+        'supply True as the construction parameter to indicate
+        'that you wanted the class to emit BOM (Byte Order Mark)
+        'NOTE: this BOM value is the indicator of a UTF-8 string
+        Dim utf8Encoding As New System.Text.UTF8Encoding(True)
+        Dim encodedString() As Byte
 
+        encodedString = utf8Encoding.GetBytes(str)
+
+        Return utf8Encoding.GetString(encodedString)
+    End Function
     ' Three things to note about writing an Async Function:
     '  - The function has an Async modifier.
     '  - Its return type is Task or Task(Of T). (See "Return Types" section.)
@@ -254,6 +264,8 @@ Public Class CreateRefLists
             ' txtInText.Text += LName + ", " + YearPublic
             'txtInText.Text += siteName.Replace(". ", ", ") + YearPublic
         End If
+        ' txtResult.Text = encode(txtResult.Text)
+        '  resRef.Text = encode(resRef.Text)
         txtResult.Refresh()
         txtResult.SelectionStart = txtResult.Text.Length
         txtResult.ScrollToCaret()

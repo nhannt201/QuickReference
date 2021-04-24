@@ -22,6 +22,7 @@ Partial Class Home
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
+        Me.components = New System.ComponentModel.Container()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Home))
         Me.FormSkin1 = New QuickReference.FormSkin()
         Me.txtStatus = New QuickReference.FlatStatusBar()
@@ -39,6 +40,7 @@ Partial Class Home
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
         Me.FlatMini1 = New QuickReference.FlatMini()
         Me.FlatClose1 = New QuickReference.FlatClose()
+        Me.tmCK = New System.Windows.Forms.Timer(Me.components)
         Me.FormSkin1.SuspendLayout()
         Me.FlatTabControl1.SuspendLayout()
         Me.tab1.SuspendLayout()
@@ -269,6 +271,10 @@ Partial Class Home
         Me.FlatClose1.Text = "FlatClose1"
         Me.FlatClose1.TextColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(243, Byte), Integer))
         '
+        'tmCK
+        '
+        Me.tmCK.Interval = 2000
+        '
         'Home
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -311,4 +317,5 @@ Partial Class Home
     Friend WithEvents txtIntro As TextBox
     Friend WithEvents lbNameVer As Label
     Friend WithEvents PictureBox1 As PictureBox
+    Friend WithEvents tmCK As Timer
 End Class
