@@ -196,8 +196,6 @@ Public Class Home
         lbNameVer.Text = My.Application.Info.ProductName + " " + My.Application.Info.Version.ToString
         txtIntro.Text = My.Application.Info.Description + vbNewLine + "---------------" + vbNewLine + "Quick Reference" + vbNewLine + "Version: " + My.Application.Info.Version.ToString + vbNewLine + "Developed by SUN Studio" + vbNewLine + "Author & Programmer: Nguyễn Trung Nhẫn" + vbNewLine + "Tester: Phạm Thành Hây" + vbNewLine + "Email contact: sunstudio.dev@gmail.com"
         txtIntro.Text += vbNewLine + "---------------" + vbNewLine + "Flat UI Theme" + vbNewLine + "Creator: iSynthesis (HF)" + vbNewLine + "Version: 1.0.4"
-
-
     End Sub
 
     'Sub loadHistory()
@@ -303,5 +301,9 @@ Public Class Home
 
     Private Sub tmCK_Tick(sender As Object, e As EventArgs) Handles tmCK.Tick
         CheckUpdateAsync()
+    End Sub
+
+    Private Sub FormSkin1_Click(sender As Object, e As EventArgs)
+
     End Sub
 End Class

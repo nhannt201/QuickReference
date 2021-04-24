@@ -196,12 +196,4 @@ Public Class SearchText
         End If
     End Sub
 
-    Private Sub btnAbout_Click(sender As Object, e As EventArgs) Handles btnAbout.Click
-        AboutBox.Show()
-
-    End Sub
-
-    Private Sub txtInput_Click(sender As Object, e As EventArgs) Handles txtInput.Click
-        txtInput.Clear()
-    End Sub
 End Class

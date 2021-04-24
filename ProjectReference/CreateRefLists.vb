@@ -48,6 +48,12 @@ Public Class CreateRefLists
         Else
             getContent(lstURL.Lines(num_now).Trim)
 
+            'xu ly
+            txtStatus.Text = "Referencing URL: " + lstURL.Lines(num_now).Trim
+            Me.Text = "Create Reference Lists: " + count_cl.ToString + "/" + numline.ToString
+            '  txtInfo.Text = "Information: " + numline.ToString + " URL need references. Completed " + count_cl.ToString + "/" + numline.ToString + " URLs."
+
+            'het xu y
             'frmSkin.Text = Me.Text
             num_now += 1
             'processRef()
@@ -72,8 +78,6 @@ Public Class CreateRefLists
     '  - As a matter of convention, its name ends in "Async".
     Async Function getContentAsync(pathurl As String) As Task
         Try
-
-
             Using client As New HttpClient()
                 Dim address As Uri = New Uri(pathurl)
                 domain = address.Host
@@ -133,25 +137,20 @@ Public Class CreateRefLists
         End Try
     End Function
     Private Sub getContent(path As String)
-        Try
-            If My.Computer.Network.IsAvailable Then
-                getContentAsync(path)
-                'xu ly
-                txtStatus.Text = "Referencing URL: " + lstURL.Lines(num_now).Trim
-                Me.Text = "Create Reference Lists: " + count_cl.ToString + "/" + numline.ToString
-                txtInfo.Text = "Information: " + numline.ToString + " URL need references. Completed " + count_cl.ToString + "/" + numline.ToString + " URLs."
+        ' Try
+        If My.Computer.Network.IsAvailable Then
+            getContentAsync(path)
 
-                'het xu y
-            Else
+        Else
                 tm1.Stop()
                 txtStatus.Text = "Reference stopped!"
                 txtStatus.Text = ("You DON'T HAVE internet connection...")
                 Me.Close()
             End If
-        Catch
-            lstErrURL.Text += path + vbNewLine
-            '  MsgBox("An error occurred, it seems that the URL you entered is not valid!")
-        End Try
+        ' Catch
+        'lstErrURL.Text += path + vbNewLine
+        '  MsgBox("An error occurred, it seems that the URL you entered is not valid!")
+        '   End Try
     End Sub
 
     Sub CreateReference()
@@ -252,7 +251,7 @@ Public Class CreateRefLists
         'Set location, size and so on if you like
         formshow.Controls.Add(newTB)
         formshow.Show()
-        MsgBox(lstErrURL.Text)
+        '  MsgBox(lstErrURL.Text)
     End Sub
 
     Private Sub txtResult_TextChanged(sender As Object, e As EventArgs) Handles txtResult.TextChanged
