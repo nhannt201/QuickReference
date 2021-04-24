@@ -254,14 +254,12 @@ Public Class CreateRefLists
         '  MsgBox(lstErrURL.Text)
     End Sub
 
-    Private Sub txtResult_TextChanged(sender As Object, e As EventArgs) Handles txtResult.TextChanged
-
-    End Sub
 
     Private Sub txtResult_Click(sender As Object, e As EventArgs) Handles txtResult.Click
         If txtResult.Text.Trim.Length > 0 Then
             Clipboard.SetText(resRef.Text)
             txtResult.SelectAll()
+            txtStatus.ForeColor = Color.Lime
             txtStatus.Text = "Status: Reference list copied!"
         End If
 

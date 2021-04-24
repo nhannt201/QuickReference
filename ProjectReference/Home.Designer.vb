@@ -51,6 +51,7 @@ Partial Class Home
         '
         'tmCK
         '
+        Me.tmCK.Enabled = True
         Me.tmCK.Interval = 2000
         '
         'FormSkin1

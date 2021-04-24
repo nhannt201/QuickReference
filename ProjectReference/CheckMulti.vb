@@ -1,13 +1,12 @@
 ﻿Public Class CheckMulti
     Private Sub CheckMulti_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Me.Hide()
-        Dim processes() As Process
-        Dim instance As Process
-        Dim process As New Process()
+        '  Dim cactientrinh() As Process
+        Dim doituong As Process
+        'Dim process As New Process()
         Dim numtam As Integer = 0
-        processes = Process.GetProcesses
-        For Each instance In processes
-            If instance.ProcessName = "QuickReference" Then
+        For Each doituong In Process.GetProcesses
+            If doituong.ProcessName = "QuickReference" Then
                 numtam += 1
             End If
         Next

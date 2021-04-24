@@ -35,7 +35,6 @@ Partial Class CheckMulti
         Me.MaximizeBox = False
         Me.MinimizeBox = False
         Me.Name = "CheckMulti"
-        Me.ShowIcon = False
         Me.ShowInTaskbar = False
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "CheckMulti"
