@@ -24,6 +24,7 @@ Partial Class ResultSearch
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(ResultSearch))
         Me.frmSkin = New QuickReference.FormSkin()
+        Me.lbClose = New System.Windows.Forms.Label()
         Me.btnR5 = New QuickReference.FlatButton()
         Me.p5 = New System.Windows.Forms.Panel()
         Me.txtUrl5 = New System.Windows.Forms.Label()
@@ -44,7 +45,6 @@ Partial Class ResultSearch
         Me.p1 = New System.Windows.Forms.Panel()
         Me.txtUrl1 = New System.Windows.Forms.Label()
         Me.txtTitle1 = New System.Windows.Forms.Label()
-        Me.lbClose = New System.Windows.Forms.Label()
         Me.frmSkin.SuspendLayout()
         Me.p5.SuspendLayout()
         Me.p4.SuspendLayout()
@@ -79,6 +79,19 @@ Partial Class ResultSearch
         Me.frmSkin.Size = New System.Drawing.Size(651, 500)
         Me.frmSkin.TabIndex = 0
         Me.frmSkin.Text = "Search Reference Results"
+        '
+        'lbClose
+        '
+        Me.lbClose.AutoSize = True
+        Me.lbClose.BackColor = System.Drawing.Color.FromArgb(CType(CType(168, Byte), Integer), CType(CType(35, Byte), Integer), CType(CType(35, Byte), Integer))
+        Me.lbClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.lbClose.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lbClose.ForeColor = System.Drawing.Color.White
+        Me.lbClose.Location = New System.Drawing.Point(633, -3)
+        Me.lbClose.Name = "lbClose"
+        Me.lbClose.Size = New System.Drawing.Size(19, 21)
+        Me.lbClose.TabIndex = 11
+        Me.lbClose.Text = "x"
         '
         'btnR5
         '
@@ -315,19 +328,6 @@ Partial Class ResultSearch
         Me.txtTitle1.TabIndex = 0
         Me.txtTitle1.Text = "Title of Website"
         '
-        'lbClose
-        '
-        Me.lbClose.AutoSize = True
-        Me.lbClose.BackColor = System.Drawing.Color.FromArgb(CType(CType(168, Byte), Integer), CType(CType(35, Byte), Integer), CType(CType(35, Byte), Integer))
-        Me.lbClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat
-        Me.lbClose.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lbClose.ForeColor = System.Drawing.Color.White
-        Me.lbClose.Location = New System.Drawing.Point(633, -3)
-        Me.lbClose.Name = "lbClose"
-        Me.lbClose.Size = New System.Drawing.Size(19, 21)
-        Me.lbClose.TabIndex = 11
-        Me.lbClose.Text = "x"
-        '
         'ResultSearch
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -339,7 +339,7 @@ Partial Class ResultSearch
         Me.MaximizeBox = False
         Me.MinimizeBox = False
         Me.Name = "ResultSearch"
-        Me.ShowIcon = False
+        Me.ShowInTaskbar = False
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "Search Results"
         Me.TransparencyKey = System.Drawing.Color.Fuchsia

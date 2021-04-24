@@ -15,7 +15,13 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_5C2DD45364D64786BB9640D2EFA2D05E"
+        "MsmKey" = "8:_1D00B92F30ED415288026554DAA4FFDC"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -34,25 +40,19 @@
         "Entry"
         {
         "MsmKey" = "8:_B2A948BC07F2F282162B9E241D19684F"
-        "OwnerKey" = "8:_D49A0FA5BB934D31B4ADF1D683C5BA6D"
+        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_BA01184E40E6BAD42BB30C8BF62B7849"
-        "OwnerKey" = "8:_D49A0FA5BB934D31B4ADF1D683C5BA6D"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_D49A0FA5BB934D31B4ADF1D683C5BA6D"
-        "OwnerKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_D5DD9B893E069281BB006CFF65A0CD2E"
-        "OwnerKey" = "8:_D49A0FA5BB934D31B4ADF1D683C5BA6D"
+        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -70,7 +70,7 @@
         "Entry"
         {
         "MsmKey" = "8:_E71F9BB6312427CFEDDE8246880EFE23"
-        "OwnerKey" = "8:_D49A0FA5BB934D31B4ADF1D683C5BA6D"
+        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -82,7 +82,7 @@
         "Entry"
         {
         "MsmKey" = "8:_EEC6DD8C30115D539B363D3BA90C010E"
-        "OwnerKey" = "8:_D49A0FA5BB934D31B4ADF1D683C5BA6D"
+        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -100,7 +100,7 @@
         "Entry"
         {
         "MsmKey" = "8:_F79CB42625C209B5B6C8C31A1F58A956"
-        "OwnerKey" = "8:_D49A0FA5BB934D31B4ADF1D683C5BA6D"
+        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -124,7 +124,7 @@
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_D49A0FA5BB934D31B4ADF1D683C5BA6D"
+        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -175,6 +175,22 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
+                    }
+                }
+            }
         }
         "Release"
         {
@@ -191,6 +207,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
     }
     "Deployable"
@@ -220,7 +244,7 @@
         }
         "File"
         {
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_5C2DD45364D64786BB9640D2EFA2D05E"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_1D00B92F30ED415288026554DAA4FFDC"
             {
             "SourcePath" = "8:..\\ProjectReference\\bin\\Debug\\icon.ico"
             "TargetName" = "8:icon.ico"
@@ -483,7 +507,7 @@
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:Quick Reference"
         "ProductCode" = "8:{F5CB0C72-4EBC-4F7E-AD51-2E2C06BE1160}"
-        "PackageCode" = "8:{E4645607-410A-493B-B225-3A3DEB01198C}"
+        "PackageCode" = "8:{DDE40B2F-47F4-4340-A6AD-41EB2FD0DBA8}"
         "UpgradeCode" = "8:{73E5BCE1-A210-429F-8762-415A33DDB6C9}"
         "AspNetVersion" = "8:4.0.30319.0"
         "RestartWWWService" = "11:FALSE"
@@ -603,7 +627,7 @@
         }
         "Shortcut"
         {
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_E5D86890427849ABB4020B2608F57B18"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_C5F17DAFAC6C4C2391526B91E84D8EAB"
             {
             "Name" = "8:Quick Reference"
             "Arguments" = "8:"
@@ -611,10 +635,10 @@
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_D49A0FA5BB934D31B4ADF1D683C5BA6D"
+            "Target" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
             "Folder" = "8:_F0780D43810346D9A3AD6440D953555D"
             "WorkingFolder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
-            "Icon" = "8:_5C2DD45364D64786BB9640D2EFA2D05E"
+            "Icon" = "8:_1D00B92F30ED415288026554DAA4FFDC"
             "Feature" = "8:"
             }
         }
@@ -1016,7 +1040,7 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_2EDB0616EC094799B8C90D04241AA717"
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_0151E57626BC4B428FA56A17657166B8"
             {
             "SourcePath" = "8:"
             "TargetName" = "8:"
@@ -1044,35 +1068,7 @@
                 {
                 }
             }
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_B854DC1999D8496B810EC97AF23D8938"
-            {
-            "SourcePath" = "8:"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            "ProjectOutputGroupRegister" = "3:1"
-            "OutputConfiguration" = "8:Release|Any CPU"
-            "OutputGroupCanonicalName" = "8:SourceFiles"
-            "OutputProjectGuid" = "8:{90932760-D4C5-4790-A3A2-91C785376D6D}"
-            "ShowKeyOutput" = "11:TRUE"
-                "ExcludeFilters"
-                {
-                }
-            }
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_D49A0FA5BB934D31B4ADF1D683C5BA6D"
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_748A2AF42B7B4EEA94FA29479E7FD64A"
             {
             "SourcePath" = "8:..\\ProjectReference\\obj\\Debug\\Quick Reference.exe"
             "TargetName" = "8:"

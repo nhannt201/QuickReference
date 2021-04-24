@@ -2,6 +2,7 @@
 Imports System.Net
 Imports System.Net.Http
 Imports System.Text
+Imports System.Text.RegularExpressions
 Imports Newtonsoft.Json.Linq
 
 Public Class CreateRef
@@ -164,6 +165,8 @@ Public Class CreateRef
             txtInText.Text += txtLName.Text + ", " + txtYearPublic.Text
             'txtInText.Text += siteName.Replace(". ", ", ") + txtYearPublic.Text
         End If
+        txtInText.Text = txtInText.Text.Replace(vbCr, "").Replace(vbLf, "").Trim
+        txtResult.Text = txtResult.Text.Replace(vbCr, "").Replace(vbLf, "").Trim
         'save history
         ' saveRecent(txtResult.Text)
     End Sub
@@ -224,8 +227,9 @@ Public Class CreateRef
             'MsgBox((urlContents))
             Dim jResults As Object = JObject.Parse(rawresp)
             txtPageName.Text = If(jResults("title") Is Nothing, "", jResults("title").ToString())
+            txtPageName.Text = txtPageName.Text.Replace(vbCr, "").Replace(vbLf, "").Trim
             If txtPageName.Text.Trim.Equals("") Then
-                txtTitle.Text = domain
+                txtTitle.Text = domain.Trim
             End If
 
             txtFName.Text = If(jResults("auhtor") Is Nothing, "", jResults("auhtor").ToString())
@@ -261,10 +265,11 @@ Public Class CreateRef
             ' MsgBox("http://" & address.Host)
             ' domain = If(jResults("domain") Is Nothing, address.Host, jResults("domain").Replace("www.", ""))
             txtSiteName.Text = If(jResults("sitename") Is Nothing, domain, jResults("sitename").ToString())
-
+            txtSiteName.Text = txtSiteName.Text.Replace(vbCr, "").Replace(vbLf, "").Trim
             If txtTitle.Text.Trim = "Title of Website" Or txtTitle.Text.Trim = domain Then
                 If txtPageName.Text.Trim.Length > 0 Then
                     txtTitle.Text = txtPageName.Text
+                    txtTitle.Text = txtTitle.Text.Replace(vbCr, "").Replace(vbLf, "")
                 End If
             End If
             txtStatus.Text = "Status: Get the information!"

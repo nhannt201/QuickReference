@@ -24,6 +24,7 @@ Partial Class Home
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Home))
+        Me.tmCK = New System.Windows.Forms.Timer(Me.components)
         Me.FormSkin1 = New QuickReference.FormSkin()
         Me.txtStatus = New QuickReference.FlatStatusBar()
         Me.FlatTabControl1 = New QuickReference.FlatTabControl()
@@ -40,7 +41,6 @@ Partial Class Home
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
         Me.FlatMini1 = New QuickReference.FlatMini()
         Me.FlatClose1 = New QuickReference.FlatClose()
-        Me.tmCK = New System.Windows.Forms.Timer(Me.components)
         Me.FormSkin1.SuspendLayout()
         Me.FlatTabControl1.SuspendLayout()
         Me.tab1.SuspendLayout()
@@ -48,6 +48,10 @@ Partial Class Home
         Me.tab4.SuspendLayout()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
+        '
+        'tmCK
+        '
+        Me.tmCK.Interval = 2000
         '
         'FormSkin1
         '
@@ -270,10 +274,6 @@ Partial Class Home
         Me.FlatClose1.TabIndex = 0
         Me.FlatClose1.Text = "FlatClose1"
         Me.FlatClose1.TextColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(243, Byte), Integer))
-        '
-        'tmCK
-        '
-        Me.tmCK.Interval = 2000
         '
         'Home
         '

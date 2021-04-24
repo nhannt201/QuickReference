@@ -214,18 +214,6 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="bin\Debug\font\segoeui.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\segoeuib.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\segoeuii.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\segoeuil.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\segoeuisl.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\segoeuiz.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\seguibl.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\seguibli.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\seguili.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\seguisb.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\seguisbi.ttf" />
-    <EmbeddedResource Include="bin\Debug\font\seguisli.ttf" />
     <None Include="My Project\app.manifest" />
     <None Include="My Project\Application.myapp">
       <Generator>MyApplicationCodeGenerator</Generator>

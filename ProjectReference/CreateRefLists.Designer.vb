@@ -68,6 +68,7 @@ Partial Class CreateRefLists
         Me.txtResult.MaxLength = 5000
         Me.txtResult.Multiline = True
         Me.txtResult.Name = "txtResult"
+        Me.txtResult.ReadOnly = True
         Me.txtResult.ScrollBars = System.Windows.Forms.ScrollBars.Both
         Me.txtResult.Size = New System.Drawing.Size(641, 218)
         Me.txtResult.TabIndex = 17
