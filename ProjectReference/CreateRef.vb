@@ -1,5 +1,6 @@
 ﻿Imports System.IO
 Imports System.Net
+Imports System.Net.Http
 Imports System.Text
 Imports Newtonsoft.Json.Linq
 
@@ -16,71 +17,74 @@ Public Class CreateRef
     Private Sub getContent(path As String)
         Try
             If My.Computer.Network.IsAvailable Then
-                Dim address As Uri = New Uri(path)
-                domain = address.Host
+                tmW.Stop()
+                getContentAsync(path)
 
-                Dim request As HttpWebRequest
-                Dim response As HttpWebResponse = Nothing
-                Dim reader As StreamReader
+                'Dim address As Uri = New Uri(path)
+                'domain = address.Host
 
-                request = DirectCast(WebRequest.Create("https://btecreferences.herokuapp.com/index.php?url=" + System.Net.WebUtility.UrlEncode(path)), HttpWebRequest)
+                'Dim request As HttpWebRequest
+                'Dim response As HttpWebResponse = Nothing
+                'Dim reader As StreamReader
 
-                response = DirectCast(request.GetResponse(), HttpWebResponse)
-                reader = New StreamReader(response.GetResponseStream(), Encoding.UTF8)
+                'request = DirectCast(WebRequest.Create("https://btecreferences.herokuapp.com/index.php?url=" + System.Net.WebUtility.UrlEncode(path)), HttpWebRequest)
 
-                Dim rawresp As String
-                rawresp = reader.ReadToEnd()
+                'response = DirectCast(request.GetResponse(), HttpWebResponse)
+                'reader = New StreamReader(response.GetResponseStream(), Encoding.UTF8)
 
-                Dim jResults As Object = JObject.Parse(rawresp)
-                txtPageName.Text = If(jResults("title") Is Nothing, "", jResults("title").ToString())
-                If txtPageName.Text.Trim.Equals("") Then
-                    txtTitle.Text = domain
-                End If
+                'Dim rawresp As String
+                'rawresp = reader.ReadToEnd()
 
-                txtFName.Text = If(jResults("auhtor") Is Nothing, "", jResults("auhtor").ToString())
-                'Dim str As String
-                Dim strArr() As String = {}
-                Dim count As Integer
-                strArr = txtFName.Text.Split(" ")
-                txtLName.Clear()
-                If (strArr.Length > 1) Then
-                    txtFName.Text = strArr(0)
-                    For count = 1 To strArr.Length - 1
-                        txtLName.Text += " " + (strArr(count))
-                        txtLName.Text = txtLName.Text.Trim
-                    Next
-                Else
-                    txtFName.Text = strArr(0)
-                End If
+                'Dim jResults As Object = JObject.Parse(rawresp)
+                'txtPageName.Text = If(jResults("title") Is Nothing, "", jResults("title").ToString())
+                'If txtPageName.Text.Trim.Equals("") Then
+                '    txtTitle.Text = domain
+                'End If
+
+                'txtFName.Text = If(jResults("auhtor") Is Nothing, "", jResults("auhtor").ToString())
+                ''Dim str As String
+                'Dim strArr() As String = {}
+                'Dim count As Integer
+                'strArr = txtFName.Text.Split(" ")
+                'txtLName.Clear()
+                'If (strArr.Length > 1) Then
+                '    txtFName.Text = strArr(0)
+                '    For count = 1 To strArr.Length - 1
+                '        txtLName.Text += " " + (strArr(count))
+                '        txtLName.Text = txtLName.Text.Trim
+                '    Next
+                'Else
+                '    txtFName.Text = strArr(0)
+                'End If
 
 
-                txtYearPublic.Text = If(jResults("published_time") Is Nothing, currentYear.ToString, jResults("published_time").ToString())
-                If txtYearPublic.Text.Length = 0 Then
-                    txtYearPublic.SelectedIndex = txtYearPublic.FindStringExact(currentYear)
-                End If
+                'txtYearPublic.Text = If(jResults("published_time") Is Nothing, currentYear.ToString, jResults("published_time").ToString())
+                'If txtYearPublic.Text.Length = 0 Then
+                '    txtYearPublic.SelectedIndex = txtYearPublic.FindStringExact(currentYear)
+                'End If
 
-                txtUrl.Text = If(jResults("url") Is Nothing, "", jResults("url").ToString())
-                'ngay ket noi
-                ' Dim currentTime As System.DateTime = System.DateTime.Now
+                'txtUrl.Text = If(jResults("url") Is Nothing, "", jResults("url").ToString())
+                ''ngay ket noi
+                '' Dim currentTime As System.DateTime = System.DateTime.Now
 
-                txtYear.Text = currentTime.Year
-                txtMonth.Text = MonthName(currentTime.Month)
-                txtDay.Text = currentTime.Day
+                'txtYear.Text = currentTime.Year
+                'txtMonth.Text = MonthName(currentTime.Month)
+                'txtDay.Text = currentTime.Day
 
-                ' MsgBox("http://" & address.Host)
-                ' domain = If(jResults("domain") Is Nothing, address.Host, jResults("domain").Replace("www.", ""))
-                txtSiteName.Text = If(jResults("sitename") Is Nothing, domain, jResults("sitename").ToString())
+                '' MsgBox("http://" & address.Host)
+                '' domain = If(jResults("domain") Is Nothing, address.Host, jResults("domain").Replace("www.", ""))
+                'txtSiteName.Text = If(jResults("sitename") Is Nothing, domain, jResults("sitename").ToString())
 
-                If txtTitle.Text.Trim = "Title of Website" Or txtTitle.Text.Trim = domain Then
-                    If txtPageName.Text.Trim.Length > 0 Then
-                        txtTitle.Text = txtPageName.Text
-                    End If
-                End If
-                txtStatus.Text = "Status: Get the information!"
-                btnCreate.Visible = True
-                'Make reference
-                CreateReference()
+                'If txtTitle.Text.Trim = "Title of Website" Or txtTitle.Text.Trim = domain Then
+                '    If txtPageName.Text.Trim.Length > 0 Then
+                '        txtTitle.Text = txtPageName.Text
+                '    End If
+                'End If
+                'txtStatus.Text = "Status: Get the information!"
+                'btnCreate.Visible = True
+                ''Make reference
                 'CreateReference()
+                ''CreateReference()
             Else
                 txtStatus.Text = ("Status: You DON'T HAVE internet connection...")
                 Me.Close()
@@ -193,13 +197,81 @@ Public Class CreateRef
 
     Private Sub tmW_Tick(sender As Object, e As EventArgs) Handles tmW.Tick
         '356
+        ' AccessTheWebAsync()
         getContent(txtUrlInput.Text)
-        Me.Height = 356
-        Me.CenterToScreen()
-        btnCreate.Enabled = True
-        tmW.Stop()
+
     End Sub
 
+    ' Three things to note about writing an Async Function:
+    '  - The function has an Async modifier.
+    '  - Its return type is Task or Task(Of T). (See "Return Types" section.)
+    '  - As a matter of convention, its name ends in "Async".
+    Async Function getContentAsync(pathurl As String) As Task
+        Using client As New HttpClient()
+            Dim address As Uri = New Uri(pathurl)
+            domain = address.Host
+            Dim getStringTask As Task(Of String) =
+            client.GetStringAsync("https://btecreferences.herokuapp.com/index.php?url=" + System.Net.WebUtility.UrlEncode(pathurl))
+            Dim rawresp As String = (Await getStringTask)
+
+            'MsgBox((urlContents))
+            Dim jResults As Object = JObject.Parse(rawresp)
+            txtPageName.Text = If(jResults("title") Is Nothing, "", jResults("title").ToString())
+            If txtPageName.Text.Trim.Equals("") Then
+                txtTitle.Text = domain
+            End If
+
+            txtFName.Text = If(jResults("auhtor") Is Nothing, "", jResults("auhtor").ToString())
+            'Dim str As String
+            Dim strArr() As String = {}
+            Dim count As Integer
+            strArr = txtFName.Text.Split(" ")
+            txtLName.Clear()
+            If (strArr.Length > 1) Then
+                txtFName.Text = strArr(0)
+                For count = 1 To strArr.Length - 1
+                    txtLName.Text += " " + (strArr(count))
+                    txtLName.Text = txtLName.Text.Trim
+                Next
+            Else
+                txtFName.Text = strArr(0)
+            End If
+
+
+            txtYearPublic.Text = If(jResults("published_time") Is Nothing, currentYear.ToString, jResults("published_time").ToString())
+            If txtYearPublic.Text.Length = 0 Then
+                txtYearPublic.SelectedIndex = txtYearPublic.FindStringExact(currentYear)
+            End If
+
+            txtUrl.Text = If(jResults("url") Is Nothing, "", jResults("url").ToString())
+            'ngay ket noi
+            ' Dim currentTime As System.DateTime = System.DateTime.Now
+
+            txtYear.Text = currentTime.Year
+            txtMonth.Text = MonthName(currentTime.Month)
+            txtDay.Text = currentTime.Day
+
+            ' MsgBox("http://" & address.Host)
+            ' domain = If(jResults("domain") Is Nothing, address.Host, jResults("domain").Replace("www.", ""))
+            txtSiteName.Text = If(jResults("sitename") Is Nothing, domain, jResults("sitename").ToString())
+
+            If txtTitle.Text.Trim = "Title of Website" Or txtTitle.Text.Trim = domain Then
+                If txtPageName.Text.Trim.Length > 0 Then
+                    txtTitle.Text = txtPageName.Text
+                End If
+            End If
+            txtStatus.Text = "Status: Get the information!"
+            btnCreate.Visible = True
+            'Make reference
+            CreateReference()
+            Me.Height = 356
+            Me.CenterToScreen()
+            btnCreate.Enabled = True
+            'CreateReference()
+
+        End Using
+
+    End Function
     Private Sub btnCreate_Click(sender As Object, e As EventArgs) Handles btnCreate.Click
         'p2.Visible = True
         'Me.StartPosition = FormStartPosition.CenterScreen

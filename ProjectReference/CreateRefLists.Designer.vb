@@ -61,6 +61,7 @@ Partial Class CreateRefLists
         '
         Me.txtResult.BackColor = System.Drawing.Color.FromArgb(CType(CType(45, Byte), Integer), CType(CType(47, Byte), Integer), CType(CType(49, Byte), Integer))
         Me.txtResult.BorderStyle = System.Windows.Forms.BorderStyle.None
+        Me.txtResult.Enabled = False
         Me.txtResult.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.txtResult.ForeColor = System.Drawing.Color.Silver
         Me.txtResult.Location = New System.Drawing.Point(33, 145)

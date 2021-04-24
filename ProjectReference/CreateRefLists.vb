@@ -1,5 +1,6 @@
 ﻿Imports System.IO
 Imports System.Net
+Imports System.Net.Http
 Imports System.Text
 Imports System.Web
 Imports Google.Apis.Services
@@ -56,70 +57,131 @@ Public Class CreateRefLists
 
 
     End Sub
+
+    ' Three things to note about writing an Async Function:
+    '  - The function has an Async modifier.
+    '  - Its return type is Task or Task(Of T). (See "Return Types" section.)
+    '  - As a matter of convention, its name ends in "Async".
+    Async Function getContentAsync(pathurl As String) As Task
+        Using client As New HttpClient()
+            Dim address As Uri = New Uri(pathurl)
+            domain = address.Host
+            Dim getStringTask As Task(Of String) =
+            client.GetStringAsync("https://btecreferences.herokuapp.com/index.php?url=" + System.Net.WebUtility.UrlEncode(pathurl.Trim))
+
+            Dim rawresp As String = Await getStringTask
+
+            Dim jResults As Object = JObject.Parse(rawresp)
+            PageName = If(jResults("title") Is Nothing, "", jResults("title").ToString())
+            ' If PageName.Trim.Equals("") Then
+            'If Title.Length > 0 Then
+            'PageName = Title
+            'End If
+            'End If
+
+            FName = If(jResults("auhtor") Is Nothing, "", jResults("auhtor").ToString())
+            'Dim str As String
+            Dim strArr() As String = {}
+            Dim count As Integer
+            strArr = FName.Split(" ")
+            LName = ""
+            If (strArr.Length > 1) Then
+                FName = strArr(0)
+                For count = 1 To strArr.Length - 1
+                    LName += " " + (strArr(count))
+                    LName = LName.Trim
+                Next
+            Else
+                FName = strArr(0)
+            End If
+
+
+            YearPublic = If(jResults("published_time") Is Nothing, currentYear, jResults("published_time").ToString())
+            URL = If(jResults("url") Is Nothing, "", jResults("url").ToString())
+            'ngay ket noi
+
+            Year = currentTime.Year
+            Month = MonthName(currentTime.Month)
+            Day = currentTime.Day
+
+            ' MsgBox("http://" & address.Host)
+            ' domain = If(jResults("domain") Is Nothing, address.Host, jResults("domain").Replace("www.", ""))
+            SiteName = If(jResults("sitename") Is Nothing, domain, jResults("sitename").ToString())
+
+
+            txtStatus.Text = "Status: Get the information!"
+            ' btnCreate.Visible = True
+            'Make reference
+            CreateReference()
+            count_cl += 1
+        End Using
+
+    End Function
     Private Sub getContent(path As String)
         Try
             If My.Computer.Network.IsAvailable Then
-                Dim address As Uri = New Uri(path)
-                domain = address.Host
-                Dim request As HttpWebRequest
-                Dim response As HttpWebResponse = Nothing
-                Dim reader As StreamReader
+                getContentAsync(path)
+                'Dim address As Uri = New Uri(path)
+                'domain = address.Host
+                'Dim request As HttpWebRequest
+                'Dim response As HttpWebResponse = Nothing
+                'Dim reader As StreamReader
 
-                request = DirectCast(WebRequest.Create("https://btecreferences.herokuapp.com/index.php?url=" + System.Net.WebUtility.UrlEncode(path.Trim)), HttpWebRequest)
+                'request = DirectCast(WebRequest.Create("https://btecreferences.herokuapp.com/index.php?url=" + System.Net.WebUtility.UrlEncode(path.Trim)), HttpWebRequest)
 
-                response = DirectCast(request.GetResponse(), HttpWebResponse)
-                reader = New StreamReader(response.GetResponseStream(), Encoding.UTF8)
+                'response = DirectCast(request.GetResponse(), HttpWebResponse)
+                'reader = New StreamReader(response.GetResponseStream(), Encoding.UTF8)
 
-                Dim rawresp As String
-                rawresp = reader.ReadToEnd()
+                'Dim rawresp As String
+                'rawresp = reader.ReadToEnd()
 
-                Dim jResults As Object = JObject.Parse(rawresp)
-                PageName = If(jResults("title") Is Nothing, "", jResults("title").ToString())
-                ' If PageName.Trim.Equals("") Then
-                'If Title.Length > 0 Then
-                'PageName = Title
+                'Dim jResults As Object = JObject.Parse(rawresp)
+                'PageName = If(jResults("title") Is Nothing, "", jResults("title").ToString())
+                '' If PageName.Trim.Equals("") Then
+                ''If Title.Length > 0 Then
+                ''PageName = Title
+                ''End If
+                ''End If
+
+                'FName = If(jResults("auhtor") Is Nothing, "", jResults("auhtor").ToString())
+                ''Dim str As String
+                'Dim strArr() As String = {}
+                'Dim count As Integer
+                'strArr = FName.Split(" ")
+                'LName = ""
+                'If (strArr.Length > 1) Then
+                '    FName = strArr(0)
+                '    For count = 1 To strArr.Length - 1
+                '        LName += " " + (strArr(count))
+                '        LName = LName.Trim
+                '    Next
+                'Else
+                '    FName = strArr(0)
                 'End If
-                'End If
-
-                FName = If(jResults("auhtor") Is Nothing, "", jResults("auhtor").ToString())
-                    'Dim str As String
-                    Dim strArr() As String = {}
-                    Dim count As Integer
-                    strArr = FName.Split(" ")
-                    LName = ""
-                    If (strArr.Length > 1) Then
-                        FName = strArr(0)
-                        For count = 1 To strArr.Length - 1
-                            LName += " " + (strArr(count))
-                            LName = LName.Trim
-                        Next
-                    Else
-                        FName = strArr(0)
-                    End If
 
 
-                YearPublic = If(jResults("published_time") Is Nothing, currentYear, jResults("published_time").ToString())
-                URL = If(jResults("url") Is Nothing, "", jResults("url").ToString())
-                'ngay ket noi
+                'YearPublic = If(jResults("published_time") Is Nothing, currentYear, jResults("published_time").ToString())
+                'URL = If(jResults("url") Is Nothing, "", jResults("url").ToString())
+                ''ngay ket noi
 
-                Year = currentTime.Year
-                    Month = MonthName(currentTime.Month)
-                    Day = currentTime.Day
+                'Year = currentTime.Year
+                'Month = MonthName(currentTime.Month)
+                'Day = currentTime.Day
 
-                    ' MsgBox("http://" & address.Host)
-                    ' domain = If(jResults("domain") Is Nothing, address.Host, jResults("domain").Replace("www.", ""))
-                    SiteName = If(jResults("sitename") Is Nothing, domain, jResults("sitename").ToString())
+                '' MsgBox("http://" & address.Host)
+                '' domain = If(jResults("domain") Is Nothing, address.Host, jResults("domain").Replace("www.", ""))
+                'SiteName = If(jResults("sitename") Is Nothing, domain, jResults("sitename").ToString())
 
 
-                txtStatus.Text = "Status: Get the information!"
-                    ' btnCreate.Visible = True
-                    'Make reference
-                    CreateReference()
-                    count_cl += 1
-                Else
-                    tm1.Stop()
+                'txtStatus.Text = "Status: Get the information!"
+                '' btnCreate.Visible = True
+                ''Make reference
+                'CreateReference()
+                'count_cl += 1
+            Else
+                tm1.Stop()
                 txtStatus.Text = "Reference stopped!"
-                MsgBox("You DON'T HAVE internet connection...")
+                txtStatus.Text = ("You DON'T HAVE internet connection...")
                 Me.Close()
             End If
         Catch

@@ -1,5 +1,6 @@
 ﻿Imports System.IO
 Imports System.Net
+Imports System.Net.Http
 Imports System.Text.RegularExpressions
 Imports Google.Apis.Services
 Imports Newtonsoft.Json.Linq
@@ -171,9 +172,18 @@ Public Class Home
                 'mot link
                 CreateRef.Close()
                 CreateRef.txtUrlInput.Text = txtInput2.Text.Trim
-                Dim address As Uri = New Uri(txtInput2.Text.Trim)
-                CreateRef.txtTitle.Text = address.Host
-                CreateRef.Show()
+                If txtInput2.Text.Trim.StartsWith("http://") Or txtInput2.Text.Trim.StartsWith("https://") Then
+                    Try
+                        Dim address As Uri = New Uri(txtInput2.Text.Trim)
+                        CreateRef.txtTitle.Text = address.Host
+                    Catch
+                        MsgBox("Invalid URL. Please enter another URL!")
+                    End Try
+                    CreateRef.Show()
+                Else
+                    MsgBox("Invalid URL. Please enter another URL!")
+                End If
+
             End If
 
         Else
@@ -186,9 +196,7 @@ Public Class Home
         lbNameVer.Text = My.Application.Info.ProductName + " " + My.Application.Info.Version.ToString
         txtIntro.Text = My.Application.Info.Description + vbNewLine + "---------------" + vbNewLine + "Quick Reference" + vbNewLine + "Version: " + My.Application.Info.Version.ToString + vbNewLine + "Developed by SUN Studio" + vbNewLine + "Author & Programmer: Nguyễn Trung Nhẫn" + vbNewLine + "Tester: Phạm Thành Hây" + vbNewLine + "Email contact: sunstudio.dev@gmail.com"
         txtIntro.Text += vbNewLine + "---------------" + vbNewLine + "Flat UI Theme" + vbNewLine + "Creator: iSynthesis (HF)" + vbNewLine + "Version: 1.0.4"
-        'read file recent
-        '    loadHistory()
-        'kiem tra cap nhat
+        CheckUpdateAsync()
 
     End Sub
 
@@ -262,5 +270,33 @@ Public Class Home
     '    btnReload.Enabled = True
     'End Sub
 
+    ' Three things to note about writing an Async Function:
+    '  - The function has an Async modifier.
+    '  - Its return type is Task or Task(Of T). (See "Return Types" section.)
+    '  - As a matter of convention, its name ends in "Async".
+    Async Function CheckUpdateAsync() As Task
+        If My.Computer.Network.IsAvailable Then
 
+            Using client As New HttpClient()
+                Try
+                    Dim getStringTask As Task(Of String) = client.GetStringAsync("https://btecreferences.herokuapp.com/version.txt")
+
+                    Dim update() As String = (Await getStringTask).Split("|")
+                    If (My.Application.Info.Version.ToString.Equals(update(0))) Then
+
+                    Else
+                        Dim result As DialogResult = MessageBox.Show("Quick Reference has a new version, do you want to update?",
+                          "Confirm update",
+                          MessageBoxButtons.YesNo)
+
+                        If (result = DialogResult.Yes) Then
+                            Process.Start(update(1))
+                        End If
+                    End If
+                Catch
+
+                End Try
+            End Using
+        End If
+    End Function
 End Class
