@@ -15,146 +15,242 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_1D00B92F30ED415288026554DAA4FFDC"
+        "MsmKey" = "8:_20066C2F60F187A319A4263350A9CB5A"
+        "OwnerKey" = "8:_E90F34A9D9E24372AA8CE48C913AED86"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_2C58C8B37D725C3B5B17127E8C6999BB"
+        "OwnerKey" = "8:_4405A238416B4F38B401F9C562BC5CC1"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_2C58C8B37D725C3B5B17127E8C6999BB"
+        "OwnerKey" = "8:_56D4FA6D448643919964CA25620D7A9D"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_2C58C8B37D725C3B5B17127E8C6999BB"
+        "OwnerKey" = "8:_20066C2F60F187A319A4263350A9CB5A"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_2C58C8B37D725C3B5B17127E8C6999BB"
+        "OwnerKey" = "8:_5403ED95C9A7EA6DEA1366536422206F"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_4405A238416B4F38B401F9C562BC5CC1"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
+        "MsmKey" = "8:_5403ED95C9A7EA6DEA1366536422206F"
+        "OwnerKey" = "8:_97863FB4EBB247499B6D7F8A525A847B"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_5403ED95C9A7EA6DEA1366536422206F"
+        "OwnerKey" = "8:_56D4FA6D448643919964CA25620D7A9D"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_5403ED95C9A7EA6DEA1366536422206F"
+        "OwnerKey" = "8:_20066C2F60F187A319A4263350A9CB5A"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_5403ED95C9A7EA6DEA1366536422206F"
+        "OwnerKey" = "8:_E90F34A9D9E24372AA8CE48C913AED86"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_558CA68B36434797A8D10CB667C5BB11"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_B2A948BC07F2F282162B9E241D19684F"
-        "OwnerKey" = "8:_F79CB42625C209B5B6C8C31A1F58A956"
+        "MsmKey" = "8:_56D4FA6D448643919964CA25620D7A9D"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_B2A948BC07F2F282162B9E241D19684F"
-        "OwnerKey" = "8:_E71F9BB6312427CFEDDE8246880EFE23"
+        "MsmKey" = "8:_860D5F1D880A40C9A68DF82773F5F7FE"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_B2A948BC07F2F282162B9E241D19684F"
-        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
+        "MsmKey" = "8:_9665F58B6DA397AA4AF3B70BB3AB878A"
+        "OwnerKey" = "8:_860D5F1D880A40C9A68DF82773F5F7FE"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_BA01184E40E6BAD42BB30C8BF62B7849"
-        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
+        "MsmKey" = "8:_9665F58B6DA397AA4AF3B70BB3AB878A"
+        "OwnerKey" = "8:_E90F34A9D9E24372AA8CE48C913AED86"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_D5DD9B893E069281BB006CFF65A0CD2E"
-        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
+        "MsmKey" = "8:_9665F58B6DA397AA4AF3B70BB3AB878A"
+        "OwnerKey" = "8:_5403ED95C9A7EA6DEA1366536422206F"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_D5DD9B893E069281BB006CFF65A0CD2E"
-        "OwnerKey" = "8:_B2A948BC07F2F282162B9E241D19684F"
+        "MsmKey" = "8:_9665F58B6DA397AA4AF3B70BB3AB878A"
+        "OwnerKey" = "8:_4405A238416B4F38B401F9C562BC5CC1"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_D5DD9B893E069281BB006CFF65A0CD2E"
-        "OwnerKey" = "8:_F79CB42625C209B5B6C8C31A1F58A956"
+        "MsmKey" = "8:_9665F58B6DA397AA4AF3B70BB3AB878A"
+        "OwnerKey" = "8:_2C58C8B37D725C3B5B17127E8C6999BB"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_E71F9BB6312427CFEDDE8246880EFE23"
-        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
+        "MsmKey" = "8:_97863FB4EBB247499B6D7F8A525A847B"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_EEC6DD8C30115D539B363D3BA90C010E"
-        "OwnerKey" = "8:_B2A948BC07F2F282162B9E241D19684F"
+        "MsmKey" = "8:_985F0743B53D5B51446A84C532BCAC0F"
+        "OwnerKey" = "8:_860D5F1D880A40C9A68DF82773F5F7FE"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_EEC6DD8C30115D539B363D3BA90C010E"
-        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
+        "MsmKey" = "8:_985F0743B53D5B51446A84C532BCAC0F"
+        "OwnerKey" = "8:_56D4FA6D448643919964CA25620D7A9D"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_EEC6DD8C30115D539B363D3BA90C010E"
-        "OwnerKey" = "8:_E71F9BB6312427CFEDDE8246880EFE23"
+        "MsmKey" = "8:_985F0743B53D5B51446A84C532BCAC0F"
+        "OwnerKey" = "8:_20066C2F60F187A319A4263350A9CB5A"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_EEC6DD8C30115D539B363D3BA90C010E"
-        "OwnerKey" = "8:_F79CB42625C209B5B6C8C31A1F58A956"
+        "MsmKey" = "8:_985F0743B53D5B51446A84C532BCAC0F"
+        "OwnerKey" = "8:_E90F34A9D9E24372AA8CE48C913AED86"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_F79CB42625C209B5B6C8C31A1F58A956"
-        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
+        "MsmKey" = "8:_985F0743B53D5B51446A84C532BCAC0F"
+        "OwnerKey" = "8:_5403ED95C9A7EA6DEA1366536422206F"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_F79CB42625C209B5B6C8C31A1F58A956"
-        "OwnerKey" = "8:_E71F9BB6312427CFEDDE8246880EFE23"
+        "MsmKey" = "8:_985F0743B53D5B51446A84C532BCAC0F"
+        "OwnerKey" = "8:_4405A238416B4F38B401F9C562BC5CC1"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_F79CB42625C209B5B6C8C31A1F58A956"
-        "OwnerKey" = "8:_BA01184E40E6BAD42BB30C8BF62B7849"
+        "MsmKey" = "8:_985F0743B53D5B51446A84C532BCAC0F"
+        "OwnerKey" = "8:_2C58C8B37D725C3B5B17127E8C6999BB"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_D5DD9B893E069281BB006CFF65A0CD2E"
+        "MsmKey" = "8:_A7F48C3EADD847368E0B5A2AECDD3BB7"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
+        "MsmKey" = "8:_CE039A4D5063468483863736C8F2CFD6"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_E71F9BB6312427CFEDDE8246880EFE23"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_BA01184E40E6BAD42BB30C8BF62B7849"
+        "MsmKey" = "8:_E90F34A9D9E24372AA8CE48C913AED86"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_F79CB42625C209B5B6C8C31A1F58A956"
+        "OwnerKey" = "8:_985F0743B53D5B51446A84C532BCAC0F"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_B2A948BC07F2F282162B9E241D19684F"
+        "OwnerKey" = "8:_E90F34A9D9E24372AA8CE48C913AED86"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_EEC6DD8C30115D539B363D3BA90C010E"
+        "OwnerKey" = "8:_20066C2F60F187A319A4263350A9CB5A"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_558CA68B36434797A8D10CB667C5BB11"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_97863FB4EBB247499B6D7F8A525A847B"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_5403ED95C9A7EA6DEA1366536422206F"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_4405A238416B4F38B401F9C562BC5CC1"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_2C58C8B37D725C3B5B17127E8C6999BB"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_56D4FA6D448643919964CA25620D7A9D"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_860D5F1D880A40C9A68DF82773F5F7FE"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_9665F58B6DA397AA4AF3B70BB3AB878A"
         "MsmSig" = "8:_UNDEFINED"
         }
     }
@@ -214,6 +310,14 @@
             "PrerequisitesLocation" = "2:1"
             "Url" = "8:"
             "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
+                    }
+                }
             }
         }
     }
@@ -244,10 +348,83 @@
         }
         "File"
         {
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_1D00B92F30ED415288026554DAA4FFDC"
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_20066C2F60F187A319A4263350A9CB5A"
             {
-            "SourcePath" = "8:..\\ProjectReference\\bin\\Debug\\icon.ico"
-            "TargetName" = "8:icon.ico"
+            "AssemblyRegister" = "3:1"
+            "AssemblyIsInGAC" = "11:FALSE"
+            "AssemblyAsmDisplayName" = "8:Google.Apis.Customsearch.v1, Version=1.43.0.1369, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL"
+                "ScatterAssemblies"
+                {
+                    "_20066C2F60F187A319A4263350A9CB5A"
+                    {
+                    "Name" = "8:Google.Apis.Customsearch.v1.DLL"
+                    "Attributes" = "3:512"
+                    }
+                }
+            "SourcePath" = "8:Google.Apis.Customsearch.v1.DLL"
+            "TargetName" = "8:"
+            "Tag" = "8:"
+            "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:TRUE"
+            "IsolateTo" = "8:"
+            }
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_2C58C8B37D725C3B5B17127E8C6999BB"
+            {
+            "AssemblyRegister" = "3:1"
+            "AssemblyIsInGAC" = "11:FALSE"
+            "AssemblyAsmDisplayName" = "8:Google.Apis.Core, Version=1.49.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL"
+                "ScatterAssemblies"
+                {
+                    "_2C58C8B37D725C3B5B17127E8C6999BB"
+                    {
+                    "Name" = "8:Google.Apis.Core.DLL"
+                    "Attributes" = "3:512"
+                    }
+                }
+            "SourcePath" = "8:Google.Apis.Core.DLL"
+            "TargetName" = "8:"
+            "Tag" = "8:"
+            "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:TRUE"
+            "IsolateTo" = "8:"
+            }
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_4405A238416B4F38B401F9C562BC5CC1"
+            {
+            "AssemblyRegister" = "3:1"
+            "AssemblyIsInGAC" = "11:FALSE"
+            "AssemblyAsmDisplayName" = "8:Google.Apis, Version=1.49.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL"
+                "ScatterAssemblies"
+                {
+                    "_4405A238416B4F38B401F9C562BC5CC1"
+                    {
+                    "Name" = "8:Google.Apis.dll"
+                    "Attributes" = "3:512"
+                    }
+                }
+            "SourcePath" = "8:..\\ProjectReference\\bin\\Debug\\Google.Apis.dll"
+            "TargetName" = "8:"
             "Tag" = "8:"
             "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
             "Condition" = "8:"
@@ -264,20 +441,113 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_B2A948BC07F2F282162B9E241D19684F"
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_5403ED95C9A7EA6DEA1366536422206F"
+            {
+            "AssemblyRegister" = "3:1"
+            "AssemblyIsInGAC" = "11:FALSE"
+            "AssemblyAsmDisplayName" = "8:Google.Apis, Version=1.49.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL"
+                "ScatterAssemblies"
+                {
+                    "_5403ED95C9A7EA6DEA1366536422206F"
+                    {
+                    "Name" = "8:Google.Apis.DLL"
+                    "Attributes" = "3:512"
+                    }
+                }
+            "SourcePath" = "8:Google.Apis.DLL"
+            "TargetName" = "8:"
+            "Tag" = "8:"
+            "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:TRUE"
+            "IsolateTo" = "8:"
+            }
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_558CA68B36434797A8D10CB667C5BB11"
+            {
+            "AssemblyRegister" = "3:1"
+            "AssemblyIsInGAC" = "11:FALSE"
+            "AssemblyAsmDisplayName" = "8:Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL"
+                "ScatterAssemblies"
+                {
+                    "_558CA68B36434797A8D10CB667C5BB11"
+                    {
+                    "Name" = "8:Newtonsoft.Json.dll"
+                    "Attributes" = "3:512"
+                    }
+                }
+            "SourcePath" = "8:..\\ProjectReference\\bin\\Debug\\Newtonsoft.Json.dll"
+            "TargetName" = "8:"
+            "Tag" = "8:"
+            "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_56D4FA6D448643919964CA25620D7A9D"
+            {
+            "AssemblyRegister" = "3:1"
+            "AssemblyIsInGAC" = "11:FALSE"
+            "AssemblyAsmDisplayName" = "8:Google.Apis.Customsearch.v1, Version=1.43.0.1369, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL"
+                "ScatterAssemblies"
+                {
+                    "_56D4FA6D448643919964CA25620D7A9D"
+                    {
+                    "Name" = "8:Google.Apis.Customsearch.v1.dll"
+                    "Attributes" = "3:512"
+                    }
+                }
+            "SourcePath" = "8:..\\ProjectReference\\bin\\Debug\\Google.Apis.Customsearch.v1.dll"
+            "TargetName" = "8:"
+            "Tag" = "8:"
+            "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_860D5F1D880A40C9A68DF82773F5F7FE"
             {
             "AssemblyRegister" = "3:1"
             "AssemblyIsInGAC" = "11:FALSE"
             "AssemblyAsmDisplayName" = "8:Google.Apis.Core, Version=1.49.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL"
                 "ScatterAssemblies"
                 {
-                    "_B2A948BC07F2F282162B9E241D19684F"
+                    "_860D5F1D880A40C9A68DF82773F5F7FE"
                     {
                     "Name" = "8:Google.Apis.Core.dll"
                     "Attributes" = "3:512"
                     }
                 }
-            "SourcePath" = "8:Google.Apis.Core.dll"
+            "SourcePath" = "8:..\\ProjectReference\\bin\\Debug\\Google.Apis.Core.dll"
             "TargetName" = "8:"
             "Tag" = "8:"
             "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
@@ -292,48 +562,17 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_BA01184E40E6BAD42BB30C8BF62B7849"
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_9665F58B6DA397AA4AF3B70BB3AB878A"
             {
             "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Google.Apis.PlatformServices, Version=1.49.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL"
+            "AssemblyIsInGAC" = "11:TRUE"
+            "AssemblyAsmDisplayName" = "8:System.Net.Http, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL"
                 "ScatterAssemblies"
                 {
-                    "_BA01184E40E6BAD42BB30C8BF62B7849"
-                    {
-                    "Name" = "8:Google.Apis.PlatformServices.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Google.Apis.PlatformServices.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_D5DD9B893E069281BB006CFF65A0CD2E"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:System.Net.Http, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"
-                "ScatterAssemblies"
-                {
-                    "_D5DD9B893E069281BB006CFF65A0CD2E"
+                    "_9665F58B6DA397AA4AF3B70BB3AB878A"
                     {
                     "Name" = "8:System.Net.Http.dll"
                     "Attributes" = "3:512"
@@ -357,20 +596,20 @@
             "IsDependency" = "11:TRUE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_E71F9BB6312427CFEDDE8246880EFE23"
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_97863FB4EBB247499B6D7F8A525A847B"
             {
             "AssemblyRegister" = "3:1"
             "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Google.Apis.Customsearch.v1, Version=1.43.0.1369, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL"
+            "AssemblyAsmDisplayName" = "8:Google.Apis.PlatformServices, Version=1.49.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL"
                 "ScatterAssemblies"
                 {
-                    "_E71F9BB6312427CFEDDE8246880EFE23"
+                    "_97863FB4EBB247499B6D7F8A525A847B"
                     {
-                    "Name" = "8:Google.Apis.Customsearch.v1.dll"
+                    "Name" = "8:Google.Apis.PlatformServices.dll"
                     "Attributes" = "3:512"
                     }
                 }
-            "SourcePath" = "8:Google.Apis.Customsearch.v1.dll"
+            "SourcePath" = "8:..\\ProjectReference\\bin\\Debug\\Google.Apis.PlatformServices.dll"
             "TargetName" = "8:"
             "Tag" = "8:"
             "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
@@ -385,23 +624,23 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_EEC6DD8C30115D539B363D3BA90C010E"
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_985F0743B53D5B51446A84C532BCAC0F"
             {
             "AssemblyRegister" = "3:1"
             "AssemblyIsInGAC" = "11:FALSE"
             "AssemblyAsmDisplayName" = "8:Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL"
                 "ScatterAssemblies"
                 {
-                    "_EEC6DD8C30115D539B363D3BA90C010E"
+                    "_985F0743B53D5B51446A84C532BCAC0F"
                     {
-                    "Name" = "8:Newtonsoft.Json.dll"
+                    "Name" = "8:Newtonsoft.Json.DLL"
                     "Attributes" = "3:512"
                     }
                 }
-            "SourcePath" = "8:Newtonsoft.Json.dll"
+            "SourcePath" = "8:Newtonsoft.Json.DLL"
             "TargetName" = "8:"
             "Tag" = "8:"
             "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
@@ -419,20 +658,60 @@
             "IsDependency" = "11:TRUE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_F79CB42625C209B5B6C8C31A1F58A956"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_A7F48C3EADD847368E0B5A2AECDD3BB7"
+            {
+            "SourcePath" = "8:..\\ProjectReference\\bin\\Debug\\QuickReference.exe.config"
+            "TargetName" = "8:QuickReference.exe.config"
+            "Tag" = "8:"
+            "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_CE039A4D5063468483863736C8F2CFD6"
+            {
+            "SourcePath" = "8:..\\ProjectReference\\bin\\Debug\\job.ico"
+            "TargetName" = "8:job.ico"
+            "Tag" = "8:"
+            "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_E90F34A9D9E24372AA8CE48C913AED86"
             {
             "AssemblyRegister" = "3:1"
             "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Google.Apis, Version=1.49.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL"
+            "AssemblyAsmDisplayName" = "8:QuickReference, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL"
                 "ScatterAssemblies"
                 {
-                    "_F79CB42625C209B5B6C8C31A1F58A956"
+                    "_E90F34A9D9E24372AA8CE48C913AED86"
                     {
-                    "Name" = "8:Google.Apis.dll"
+                    "Name" = "8:QuickReference.exe"
                     "Attributes" = "3:512"
                     }
                 }
-            "SourcePath" = "8:Google.Apis.dll"
+            "SourcePath" = "8:..\\ProjectReference\\bin\\Debug\\QuickReference.exe"
             "TargetName" = "8:"
             "Tag" = "8:"
             "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
@@ -447,7 +726,7 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
         }
@@ -506,14 +785,14 @@
         {
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:Quick Reference"
-        "ProductCode" = "8:{F5CB0C72-4EBC-4F7E-AD51-2E2C06BE1160}"
-        "PackageCode" = "8:{DDE40B2F-47F4-4340-A6AD-41EB2FD0DBA8}"
+        "ProductCode" = "8:{B4923F0C-FDB3-4DB9-A262-F1D25ADF8FAD}"
+        "PackageCode" = "8:{E24D4502-3BD7-4399-92C1-F0CB619DAB66}"
         "UpgradeCode" = "8:{73E5BCE1-A210-429F-8762-415A33DDB6C9}"
         "AspNetVersion" = "8:4.0.30319.0"
         "RestartWWWService" = "11:FALSE"
         "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
-        "InstallAllUsers" = "11:TRUE"
+        "InstallAllUsers" = "11:FALSE"
         "ProductVersion" = "8:1.0.0"
         "Manufacturer" = "8:SUN Studio"
         "ARPHELPTELEPHONE" = "8:"
@@ -627,18 +906,18 @@
         }
         "Shortcut"
         {
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_C5F17DAFAC6C4C2391526B91E84D8EAB"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_1B67FF17C43A4678BFE60E51193CED37"
             {
-            "Name" = "8:Quick Reference"
+            "Name" = "8:Shortcut to QuickReference.exe"
             "Arguments" = "8:"
             "Description" = "8:"
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_748A2AF42B7B4EEA94FA29479E7FD64A"
+            "Target" = "8:_E90F34A9D9E24372AA8CE48C913AED86"
             "Folder" = "8:_F0780D43810346D9A3AD6440D953555D"
             "WorkingFolder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
-            "Icon" = "8:_1D00B92F30ED415288026554DAA4FFDC"
+            "Icon" = "8:_CE039A4D5063468483863736C8F2CFD6"
             "Feature" = "8:"
             }
         }
@@ -1040,7 +1319,7 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_0151E57626BC4B428FA56A17657166B8"
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_57198380F3AD4DDCAB17C5829E129252"
             {
             "SourcePath" = "8:"
             "TargetName" = "8:"
@@ -1060,36 +1339,8 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             "ProjectOutputGroupRegister" = "3:1"
-            "OutputConfiguration" = "8:Release|Any CPU"
+            "OutputConfiguration" = "8:"
             "OutputGroupCanonicalName" = "8:ContentFiles"
-            "OutputProjectGuid" = "8:{90932760-D4C5-4790-A3A2-91C785376D6D}"
-            "ShowKeyOutput" = "11:TRUE"
-                "ExcludeFilters"
-                {
-                }
-            }
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_748A2AF42B7B4EEA94FA29479E7FD64A"
-            {
-            "SourcePath" = "8:..\\ProjectReference\\obj\\Debug\\Quick Reference.exe"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_7D02D5BC12BB45A5B41BD57027A98B5A"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            "ProjectOutputGroupRegister" = "3:1"
-            "OutputConfiguration" = "8:Release|Any CPU"
-            "OutputGroupCanonicalName" = "8:Built"
             "OutputProjectGuid" = "8:{90932760-D4C5-4790-A3A2-91C785376D6D}"
             "ShowKeyOutput" = "11:TRUE"
                 "ExcludeFilters"

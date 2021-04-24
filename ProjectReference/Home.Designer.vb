@@ -233,7 +233,7 @@ Partial Class Home
         Me.lbNameVer.AutoSize = True
         Me.lbNameVer.Font = New System.Drawing.Font("Segoe UI", 24.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lbNameVer.ForeColor = System.Drawing.Color.Silver
-        Me.lbNameVer.Location = New System.Drawing.Point(169, 22)
+        Me.lbNameVer.Location = New System.Drawing.Point(168, 22)
         Me.lbNameVer.Name = "lbNameVer"
         Me.lbNameVer.Size = New System.Drawing.Size(261, 45)
         Me.lbNameVer.TabIndex = 6
@@ -242,9 +242,9 @@ Partial Class Home
         'PictureBox1
         '
         Me.PictureBox1.Image = CType(resources.GetObject("PictureBox1.Image"), System.Drawing.Image)
-        Me.PictureBox1.Location = New System.Drawing.Point(41, 46)
+        Me.PictureBox1.Location = New System.Drawing.Point(17, 22)
         Me.PictureBox1.Name = "PictureBox1"
-        Me.PictureBox1.Size = New System.Drawing.Size(106, 105)
+        Me.PictureBox1.Size = New System.Drawing.Size(146, 178)
         Me.PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom
         Me.PictureBox1.TabIndex = 5
         Me.PictureBox1.TabStop = False
